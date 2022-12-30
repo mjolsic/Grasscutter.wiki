@@ -2,6 +2,7 @@
 This is a fork of official GC which intends to fill in missing features.
 
 ## Fork Progresssion
+ Note that all branches are in development. Bugs will be encountered if used.
 ### Branch
 * Quest
 * Hidden
