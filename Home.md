@@ -1,4 +1,4 @@
-### Welcome to the Grasscutter wiki!
+## Welcome to the Grasscutter wiki!
 This is a fork of official GC which intends to fill in missing features.
 
 ## Fork Progresssion
