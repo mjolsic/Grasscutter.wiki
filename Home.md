@@ -8,3 +8,11 @@ This is a fork of official GC which intends to fill in missing features.
 * Hidden
 * Main
 * SereniteaPot-Basic-Function-Fix
+
+## Features in Progress
+| Features | Branches |
+| --- | --- |
+| Quest Progression | all |
+| Serenitea Pot Basic Function | SereniteaPot-Basic-Function-Fix |
+
+
